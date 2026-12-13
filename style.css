@@ -1,0 +1,11 @@
+:root{color-scheme:light}
+body{margin:0;background:linear-gradient(#fbeedd,#f4dcc4) fixed;color:#305c63;font:17px/1.65 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,sans-serif}
+main{max-width:700px;margin:0 auto;padding:48px 22px 80px}
+.card{background:#fffdf9cc;border-radius:26px;padding:22px 26px;margin:18px 0}
+h1{font-size:2.3em;margin:.1em 0;color:#305c63}
+h1 span{color:#f2857a}
+h2{margin:1.4em 0 .3em;color:#5aa98f}
+a{color:#e0675b}
+nav{display:flex;gap:18px;margin-bottom:24px;font-weight:700}
+.lang{opacity:.7;font-size:.9em}
+small{opacity:.65}
